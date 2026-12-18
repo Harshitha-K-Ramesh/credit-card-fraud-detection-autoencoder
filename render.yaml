@@ -3,8 +3,11 @@ services:
     name: sentinelae-credit-fraud-detection
     runtime: docker
     plan: free
+    healthCheckPath: /api/health
     envVars:
       - key: HOST
         value: 0.0.0.0
       - key: OPEN_BROWSER
         value: "0"
+      - key: OMP_NUM_THREADS
+        value: "1"

@@ -1,0 +1,118 @@
+{
+  "best_experiment_id": "exp_09_quantile_dae_gelu",
+  "best_experiment_name": "Quantile-Normal DAE (GELU, [128,64]->26, StdMSE)",
+  "config": {
+    "exp_id": "exp_09_quantile_dae_gelu",
+    "name": "Quantile-Normal DAE (GELU, [128,64]->26, StdMSE)",
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "latent_dim": 26,
+    "activation": "gelu",
+    "norm_type": "layer",
+    "dropout": 0.0,
+    "scaler_name": "quantile",
+    "train_loss_type": "mse",
+    "score_metric": "std_mse",
+    "learning_rate": 0.003,
+    "batch_size": 8192,
+    "epochs": 90,
+    "weight_decay": 0.0001,
+    "noise_std": 0.6,
+    "l1_latent": 0.0
+  },
+  "architecture": {
+    "input_dim": 31,
+    "encoder_hidden_dims": [
+      128,
+      64
+    ],
+    "latent_dim": 26,
+    "decoder_hidden_dims": [
+      64,
+      128
+    ],
+    "encoder_flow": [
+      31,
+      128,
+      64,
+      26
+    ],
+    "decoder_flow": [
+      26,
+      64,
+      128,
+      31
+    ],
+    "activation": "gelu",
+    "dropout": 0.0,
+    "norm_type": "layer",
+    "compression_ratio": 1.19,
+    "total_parameters": 28857,
+    "trainable_parameters": 28857
+  },
+  "threshold": 36.55878448486328,
+  "threshold_meta": {
+    "best_f1_threshold": 36.55878448486328,
+    "val_f1_at_best": 80.0,
+    "val_precision_at_best": 84.375,
+    "val_recall_at_best": 76.0563,
+    "unsupervised_p995_normal_threshold": 4.80192232131958
+  },
+  "device_trained": "cuda",
+  "split_stats": {
+    "rows_before_dedup": 284807,
+    "rows_after_dedup": 283726,
+    "duplicates_removed": 1081,
+    "train_pool_total": 198608,
+    "train_normal_only_used": 198277,
+    "train_frauds_excluded_from_training": 331,
+    "val_total": 42559,
+    "val_normal": 42488,
+    "val_fraud": 71,
+    "test_total": 42559,
+    "test_normal": 42488,
+    "test_fraud": 71,
+    "engineered_feature_count": 31,
+    "engineered_feature_names": [
+      "Time_sin",
+      "Time_cos",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25",
+      "V26",
+      "V27",
+      "V28",
+      "LogAmount"
+    ]
+  },
+  "train_normal_score_summary": {
+    "mean": 1.020346,
+    "median": 0.808746,
+    "p95": 2.160967,
+    "p99": 3.587418
+  }
+}

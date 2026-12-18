@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sentinelae-credit-fraud-detection
+    runtime: docker
+    plan: free
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: OPEN_BROWSER
+        value: "0"

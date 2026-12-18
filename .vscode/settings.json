@@ -1,0 +1,16 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/../.venv/Scripts/python.exe",
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": [
+    "tests"
+  ],
+  "git.path": "C:/Users/Bhuvana K R/AppData/Local/Programs/Git/cmd/git.exe",
+  "terminal.integrated.env.windows": {
+    "PATH": "${env:LOCALAPPDATA}\\Programs\\Git\\cmd;${env:LOCALAPPDATA}\\Programs\\gh\\bin;${env:LOCALAPPDATA}\\Programs\\nodejs;${env:PATH}"
+  },
+  "editor.formatOnSave": true,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  }
+}

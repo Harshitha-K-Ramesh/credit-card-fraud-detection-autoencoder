@@ -1,0 +1,20 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Raw dataset (150 MB exceeds GitHub 100 MB limit; auto-downloaded on startup)
+data/raw/
+data/processed/
+
+# Frontend dependencies & build cache
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

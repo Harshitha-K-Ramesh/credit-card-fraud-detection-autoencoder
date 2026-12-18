@@ -32,7 +32,7 @@ Evaluated once on `42,559` unseen transactions (`42,488` normal, `71` fraud) usi
 
 1. Open the project folder in VS Code:
    ```powershell
-   code "C:\Users\Bhuvana K R\OneDrive\Desktop\DL_LCD\credit_fraud_detection"
+   code ""C:\Users\harsh\OneDrive\Desktop\credit_fraud_detection_project.zip""
    ```
 2. **Run / Debug with F5:** `.vscode/launch.json` includes ready-to-use configurations:
    - `SentinelAE: Launch Full App (Port 8000)` — runs the full FastAPI + built React app.
